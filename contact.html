@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <link rel="stylesheet" href="style3.css">
+
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Kanit:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=PT+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: kanit, sans-serif;
+
+        }
+
+
+
+
+        * button {
+            cursor: pointer;
+        }
+
+        * a {
+            text-decoration: none;
+        }
+
+
+
+        /* it is for header */
+
+        .display-alignment {
+            width: 90%;
+            margin: auto;
+        }
+
+
+        #hero .get-in-touch {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-top: 10%;
+        }
+
+        .get-in-touch h1 {
+            font-size: 100px;
+            width: 50%;
+            color: rgb(33, 37, 41);
+            font-weight: 600;
+
+        }
+
+        .get-in-touch p {
+            font-size: 16px;
+            width: 20%;
+
+        }
+
+        .web {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .web {
+            color: #121212;
+            padding: 0px 0px 10px 0px;
+        }
+
+        #input {
+            padding: 80px 0px 0px 0px;
+            margin-top: 80px;
+            display: flex;
+            justify-content: space-between;
+            align-items: top;
+            margin-bottom: 10%;
+
+        }
+
+        .box_1 h3 {
+
+            padding: 0px 0px 20px 0px;
+            width: 60%;
+        }
+
+
+
+        .number {
+            padding: 0px 0px 10px 0px;
+            color: #121212;
+        }
+
+        .site {
+            padding-bottom: 10px;
+            color: #121212;
+        }
+
+        .credentials input {
+            padding: 18px 82px;
+            width: 100%;
+            margin: 10px 0px;
+            border: none;
+            border-bottom: 1px solid gray;
+            font-size: 16px;
+        }
+
+        .credentials {
+            display: flex;
+            width: 100%;
+            gap: 20px;
+        }
+
+        .service {
+            padding: 10px 40px;
+            width: 60%;
+            margin: 10px 0px;
+            font-size: 16px;
+        }
+
+        .budget {
+            padding: 10px 40px;
+            width: 60%;
+            margin: 10px 0px;
+            font-size: 16px;
+        }
+
+        #b-2 {
+            display: flex;
+
+        }
+
+        #b-2 .service {
+            border: none;
+        }
+
+        #b-2 .budget {
+            border: none;
+        }
+
+        .message input {
+            padding: 10px 40px;
+            width: 100%;
+            border: none;
+            border-bottom: 1px solid gray;
+            font-size: 16px;
+        }
+
+        #box-2 {
+            width: 70%;
+            padding-bottom: 50px;
+        }
+
+        .border {
+            border: none;
+
+        }
+
+        .btn {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-bottom: 10%;
+
+        }
+
+        .btn button {
+
+            border-radius: 100%;
+            height: 170px;
+            width: 170px;
+            font-size: 18px;
+            background-color: white;
+        }
+
+        .btn button:hover {
+            background-color: blue;
+            color: white;
+            transition: 0.5s;
+
+        }
+
+
+
+
+
+
+
+        /* it is for responsiveness */
+        @media (max-width:576px) {
+
+            .get-in-touch {
+                flex-direction: column;
+                gap: 20px;
+            }
+
+            .get-in-touch h1 {
+                font-size: 40px;
+                width: 100%;
+            }
+
+            .get-in-touch p {
+                width: 100%;
+            }
+
+            #input {
+                flex-direction: column;
+                gap: 40px;
+            }
+
+            .credentials {
+                flex-direction: column;
+            }
+
+            #b-2 {
+                flex-direction: column;
+            }
+
+            .service,
+            .budget {
+                width: 100%;
+            }
+
+            .box-2 {
+                width: 100%;
+            }
+
+            .btn button {
+                width: 120px;
+                height: 120px;
+                font-size: 14px;
+            }
+
+        }
+
+        /* tablet */
+
+
+
+
+
+
+
+
+        /*it is for Tablets */
+        @media (max-width:768px) {
+
+            .get-in-touch {
+                flex-direction: column;
+                gap: 20px;
+            }
+
+            .get-in-touch h1 {
+                font-size: 60px;
+                width: 100%;
+            }
+
+            .get-in-touch p {
+                width: 100%;
+            }
+
+            #input {
+                flex-direction: column;
+                gap: 40px;
+            }
+
+            .box-2 {
+                width: 100%;
+            }
+
+            .credentials {
+                flex-direction: column;
+            }
+
+            #b-2 {
+                flex-direction: column;
+            }
+
+            .service,
+            .budget {
+                width: 100%;
+            }
+
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <header>
+        <nav>
+            <img src="assets/logo.png" alt="logo" id="logo" />
+
+            <div class="menu-icon">☰</div>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="pages.html">Pages</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="team.html">Team</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+
+
+    <!-- it is for hero -->
+
+    <section id="hero" class="display-alignment">
+        <div class="get-in-touch">
+            <h1>Let's Get In Touch</h1>
+
+            <p>Great! We're excited to hear from you and let's start something special togerter. call us for any
+                inquery.</p>
+        </div>
+
+
+
+    </section>
+
+
+
+
+
+    <div id="input" class="display-alignment">
+
+        <div class="box_1">
+            <h3>Dont Be Afraid Man! Say Hello</h3>
+            <div class="web">
+                <a href="" class="number"></a>+(2)578-365-379
+                <a href="" class="site">codeupscale.com</a>
+                <span>230 Norman Street New York,
+                    QC (USA) H8R 1A1</span>
+            </div>
+        </div>
+
+
+
+        <div class="box-2">
+            <div id="b-1" class="credentials">
+                <input type="text" placeholder=" Name">
+                <input type="text" placeholder=" Email">
+            </div>
+            <div id="b-2">
+                <select class="service">
+                    <option value="">Select a service</option>
+                    <option>UI/UX Design</option>
+                    <option value=>Web Design and Development</option>
+                    <option>Cloud Migration</option>
+                </select>
+                <select class="budget">
+                    <option>Choose a budget</option>
+                    <option>$1-500$</option>
+                    <option>$500-1000$</option>
+                    <option>$1000-2000$option>
+                </select>
+
+            </div>
+            <div id="b-3" class="message">
+                <input type="text" placeholder="Message">
+            </div>
+
+        </div>
+    </div>
+
+    <div class="btn" class="display-alignment">
+        <button>send messages</button>
+
+    </div>
+
+
+
+
+
+
+
+
+
+    <div id="mian-footer">
+        <div class="img"></div>
+        <div class="footer-content">
+            <div class="main-content">
+
+                <div class="footer-content1">
+                    <div class="colum1">
+                        <div class="colum1-content">
+                            <img src="https://codeupscale-website.vercel.app/_next/image?url=%2Fimages%2Flogo.png&w=384&q=75"
+                                alt="logo">
+                            <div class="colum1-text">
+                                <p>When do they work well, and when do they on us and finally, when do we actually need
+                                    how can we avoid them.
+                                <p>
+                            </div>
+                            <div class="icon">
+                                <i class="fa fa-facebook"></i>
+                                <i class="fa fa-twitter"></i>
+                                <i class="fa fa-instagram"></i>
+                                <i class="fa fa-linkedin"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="colum2">
+                        <li class="lead">Information</li>
+                        <li>About Company</li>
+                        <li>Case Study</li>
+                        <li>Career</li>
+                        <li>Blog</li>
+                        <li>Contact</li>
+                    </div>
+                    <div class="colum3">
+                        <li class="lead2">Contact Us</li>
+                        <li>Valentin, Street Road 24, New York, USA - 67452</li>
+                        <li>(+02) 574 - 328 - 301</li>
+                        <li>info@buildyexample.com</li>
+                    </div>
+
+                </div>
+                <div class="footer-content2">
+                    <div class="reserved">
+                        <p>© 2022 - 2025 | Alrights reserved <span>codeupscale.com</span></p>
+
+                    </div>
+                    <div class="email">
+                        <input type="email" placeholder="Enter your email">
+                        <i class="fa fa-envelope"></i>
+
+                    </div>
+                </div>
+            </div>
+            <div class="time-content">
+                <div class="have">
+                    <h1>Have a project in your mind?</h1>
+                    <h2>09 : 00 AM - 10 : 30 PM</h2>
+                    <h3>Saturday - Thursday</h3>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+
+
+
+</body>
+
+</html>

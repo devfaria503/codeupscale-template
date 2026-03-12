@@ -1,0 +1,1603 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- <link rel="stylesheet" href="style.css"> -->
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            /* for font style */
+            font-family: 'Poppins', sans-serif;
+        }
+
+        * button {
+            cursor: pointer;
+        }
+
+        * a {
+            text-decoration: none;
+        }
+
+
+
+        /* it is for header */
+
+        header {
+            background: white;
+            height: 105px;
+            width: 100%;
+            position: sticky;
+            top: 0;
+            box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.15);
+            z-index: 1000;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 105px;
+            width: 91%;
+            margin: auto;
+        }
+
+        #logo {
+            width: 180px;
+        }
+
+        nav ul {
+            display: flex;
+            gap: 40px;
+            align-items: center;
+        }
+
+        nav ul li {
+            list-style: none;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: #626060;
+            font-size: 17px;
+            font-weight: 500;
+            transition: 0.2s;
+        }
+
+        nav ul li a:hover {
+            color: #0141be;
+        }
+
+        /* hamburger icon */
+
+        .menu-icon {
+            font-size: 28px;
+            display: none;
+            cursor: pointer;
+        }
+
+        /* Tablet */
+
+        @media(max-width:992px) {
+
+            nav ul {
+                gap: 25px;
+            }
+
+        }
+
+        /* Mobile */
+
+        @media(max-width:768px) {
+
+            .menu-icon {
+                display: block;
+            }
+
+            .nav-links {
+                position: absolute;
+                top: 105px;
+                left: 0;
+                width: 100%;
+                background: white;
+                flex-direction: column;
+                gap: 25px;
+                padding: 25px 0;
+                display: none;
+            }
+
+            .nav-links.active {
+                display: flex;
+            }
+
+        }
+
+
+
+
+
+
+
+
+
+
+
+        /* it is for hero */
+
+        #hero {
+            background-color: black;
+        }
+
+        #hero .content {
+            display: flex;
+            color: white;
+            margin: 0 auto 0 auto;
+            width: 92%;
+            justify-content: space-between;
+            padding: 3% 0px 0px 0px;
+        }
+
+        #hero #b1 {
+            width: 51%;
+            /* border: 1px solid white; */
+        }
+
+        #hero #b1 h1 {
+            font-size: 53px;
+            font-weight: 600;
+        }
+
+        #hero #b1 h2 {
+            font-weight: 400;
+            font-size: 27px;
+            width: 519px;
+            line-height: 46px;
+            margin: 15px 0px 0px 0px;
+        }
+
+        #hero #b1 #a1 {
+            display: block;
+        }
+
+        #hero #b1 #a1 button {
+            background-color: white;
+            color: black;
+            height: 74px;
+            width: 203px;
+            font-size: 26px;
+            margin: 25px 0px 0px 0px;
+        }
+
+
+
+        #hero #b1 #a2 {
+            color: white;
+            font-size: 27px;
+            margin: 19px 0px 0px 0px;
+            display: block;
+            text-decoration-line: underline;
+            text-decoration-style: dotted;
+            text-underline-offset: 17px;
+            transition: 0.1s all;
+        }
+
+        #hero #b1 #a2:hover {
+            color: #0141be;
+            text-decoration-color: white;
+        }
+
+        #hero #b2 {
+            width: 48%;
+        }
+
+
+        #hero #b2 img {
+            height: auto;
+            width: 100%;
+            /* border-bottom-left-radius: 129px; */
+            border-top-left-radius: 129px;
+        }
+
+
+
+
+
+        /* it is for main */
+
+        #move-s {
+            background: black;
+            padding: 263px 0px 70px 0px;
+        }
+
+        #move {
+            overflow: hidden;
+            width: 92%;
+            margin: 0px auto 0px auto;
+            display: block;
+            background: black;
+        }
+
+        #move .content {
+            display: flex;
+            gap: 108px;
+            width: max-content;
+            animation: scroll 5s linear infinite;
+            width: 100%;
+        }
+
+        #move img {
+            height: auto;
+            border-radius: 8px;
+            width: 177px;
+        }
+
+        @keyframes scroll {
+            from {
+                transform: translateX(0);
+            }
+
+            to {
+                transform: translateX(-50%);
+            }
+        }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        #scroll .content {
+            font-size: 137px;
+            font-weight: 700;
+            text-align: center;
+            margin: 9% auto 0px auto;
+            display: block;
+            padding: 35vh 0px;
+        }
+
+        #scroll .content h2 {
+            font-size: 168px;
+            font-weight: 500;
+            text-align: center;
+            margin: 0px auto 0px auto;
+            width: 901px;
+            line-height: 185px;
+        }
+
+
+
+
+
+
+
+
+
+
+
+
+
+        * {
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+        }
+
+        .protfolio-container {
+            width: 100%;
+            height: 180vh;
+            background-color: black;
+            display: flex;
+
+
+
+        }
+
+        .protfolio-card1 {
+            height: 60vh;
+            color: black;
+            width: 25%;
+            display: flex;
+            font-family: Arial, Helvetica, sans-serif;
+
+
+        }
+
+        .protfolio-card1 h2 {
+            height: 50px;
+            display: flex;
+            align-items: center;
+            font-size: 26px;
+            color: white;
+            justify-content: center;
+        }
+
+        .card1-bold-text {
+            display: flex;
+            flex-direction: column;
+            row-gap: 10px;
+        }
+
+        .protfolio-card1-text strong {
+            color: #32c0ca;
+
+        }
+
+        .protfolio-card1-text p {
+            width: 40%;
+            color: white;
+        }
+
+
+
+
+        .protfolio-card2 {
+            width: 100%;
+            height: 180vh;
+            display: flex;
+            flex-direction: column;
+            gap: 40px;
+            font-family: Arial, Helvetica, sans-serif;
+
+
+        }
+
+        .protfolio-card1-text {
+            width: 90%;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            row-gap: 50px;
+            align-content: space-around;
+        }
+
+        .protfolio-card2-img-card {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .protfolio-card2-text {
+            display: flex;
+            flex-direction: column;
+            justify-content: space-around;
+            height: 120px;
+            width: 90%;
+            color: white;
+
+        }
+
+        .img-card {
+            width: 48%;
+            height: 50vh;
+            background-color: #21232b;
+            ;
+
+        }
+
+        .img-card:hover {
+            float: left;
+            width: 70%;
+            background-color: purple;
+            transition: 0.3s;
+
+        }
+
+        .img-logo-bg1 {
+            width: 150px;
+            height: 150px;
+            background-image: url(lot-white-new.webp);
+            background-position: center;
+            background-size: contain;
+            background-repeat: no-repeat;
+            margin-left: 50px;
+
+        }
+
+
+        .img-logo-bg2 {
+            width: 200px;
+            height: 200px;
+            background-image: url(logo-white.webp);
+            background-position: center;
+            background-size: contain;
+            background-repeat: no-repeat;
+            margin-left: 50px;
+
+        }
+
+
+        .img-logo-bg3 {
+            width: 150px;
+            height: 150px;
+            background-image: url(logo-white1.webp);
+            background-position: center;
+            background-size: contain;
+            background-repeat: no-repeat;
+            margin-left: 50px;
+
+        }
+
+
+        .img-logo-bg4 {
+            width: 150px;
+            height: 150px;
+            background-image: url(logo-white2.webp);
+            background-position: center;
+            background-size: contain;
+            background-repeat: no-repeat;
+            margin-left: 50px;
+
+        }
+
+
+        .img-logo-bg5 {
+            width: 150px;
+            height: 150px;
+            background-image: url(logo-white3.webp);
+            background-position: center;
+            background-size: contain;
+            background-repeat: no-repeat;
+            margin-left: 50px;
+
+        }
+
+
+        .img-logo-bg6 {
+            width: 150px;
+            height: 150px;
+            background-image: url(logo-white4.webp);
+            background-position: center;
+            background-size: contain;
+            background-repeat: no-repeat;
+            margin-left: 50px;
+
+        }
+
+
+        /* Tablet */
+        @media (max-width: 992px) {
+
+            .protfolio-container {
+                flex-direction: column;
+                height: auto;
+            }
+
+            .protfolio-card1 {
+                width: 100%;
+                height: auto;
+            }
+
+            .protfolio-card2 {
+                width: 100%;
+                height: auto;
+            }
+
+            .protfolio-card2-text {
+                height: auto;
+            }
+
+            .img-card {
+                width: 48%;
+            }
+
+        }
+
+
+        /* Mobile */
+        @media (max-width: 600px) {
+
+            .protfolio-container {
+                flex-direction: column;
+            }
+
+            .protfolio-card1 {
+                width: 100%;
+            }
+
+            .protfolio-card2 {
+                width: 100%;
+            }
+
+            .img-card {
+                width: 100%;
+                height: 40vh;
+            }
+
+            .protfolio-card1-text p {
+                width: 100%;
+            }
+
+        }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: "Poppins", sans-serif;
+            color: #222;
+        }
+
+        img {
+            max-width: 100%;
+            display: block;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: auto;
+            padding: 60px 20px;
+        }
+
+        .about-title {
+            font-size: 60px;
+            text-align: center;
+            margin-bottom: 60px;
+            line-height: 1.2;
+        }
+
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            gap: 40px;
+            align-items: center;
+        }
+
+        .big-img {
+            height: 500px;
+            background: url("https://codeupscale-website.vercel.app/_next/static/media/a1.2acb1a89.jpg") center/cover;
+            border-radius: 10px;
+        }
+
+        .about-text p {
+            font-size: 18px;
+            line-height: 1.7;
+            margin-bottom: 20px;
+        }
+
+        .shape {
+            width: 140px;
+            margin-top: 10px;
+        }
+
+        .small-img img {
+            border-radius: 10px;
+        }
+
+        .services {
+            background: #fafafa;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+        }
+
+        .service-card {
+            padding: 60px;
+            border-right: 1px solid #eee;
+            border-bottom: 1px solid #eee;
+            transition: 0.3s;
+        }
+
+        .service-card:hover {
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+        }
+
+        .service-card h3 {
+            font-size: 40px;
+            margin-bottom: 20px;
+        }
+
+        .line {
+            display: inline-block;
+            width: 60px;
+            height: 2px;
+            background: #888;
+            margin-right: 10px;
+            vertical-align: middle;
+        }
+
+        .service-card p {
+            color: #666;
+            margin-bottom: 20px;
+        }
+
+        .service-card ul {
+            list-style: none;
+        }
+
+        .service-card li {
+            margin-bottom: 10px;
+        }
+
+        /* RESPONSIVE */
+
+        @media (max-width: 1024px) {
+            .about-title {
+                font-size: 44px;
+            }
+
+            .about-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+
+            .big-img {
+                height: 420px;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .about-grid {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+
+            .services-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .service-card {
+                border-right: none;
+            }
+
+            .about-title {
+                font-size: 34px;
+            }
+        }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        .Internataional-image-hero-section {
+            background-color: white;
+            width: 80%;
+            margin: 90px auto 0px auto;
+            border: 0.1px solid grey;
+            display: flex;
+            flex-direction: column;
+            gap: 5px;
+            justify-content: end;
+            height: 80vh;
+
+        }
+
+        #Internataional-content {
+            color: #212529;
+            font-size: 60px;
+            width: 96%;
+            margin: auto;
+            margin: 0px 0px 8px;
+        }
+
+        #Internataional-content-small {
+            color: #555555;
+            font-size: 18px;
+        }
+
+        .image-line1 {
+            display: flex;
+            width: 98%;
+            margin: auto;
+
+
+        }
+
+        .border {
+            border: 1px solid #e9e9e9;
+            height: 120px;
+            width: 90%;
+            text-align: center;
+            position: relative;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+
+        }
+
+        .border img {
+            height: 100;
+            width: 70;
+        }
+
+        /* Image line2 */
+        .image-line2 {
+            display: flex;
+
+            width: 98%;
+            margin: auto;
+
+        }
+
+        /* ========== Tablet Devices ========== */
+        @media (max-width: 992px) {
+
+            .Internataional-image-hero-section {
+                width: 90%;
+                height: auto;
+                padding: 20px 0;
+            }
+
+            #Internataional-content {
+                font-size: 40px;
+            }
+
+            .image-line1,
+            .image-line2 {
+                flex-wrap: wrap;
+            }
+
+            .border {
+                width: 33.33%;
+            }
+
+        }
+
+
+        /* ========== Mobile Devices ========== */
+        @media (max-width: 768px) {
+
+            #Internataional-content {
+                font-size: 32px;
+                text-align: center;
+            }
+
+            #Internataional-content-small {
+                text-align: center;
+                font-size: 16px;
+            }
+
+            .border {
+                width: 50%;
+                height: 100px;
+            }
+
+        }
+
+
+        /* ========== Small Mobile ========== */
+        @media (max-width: 480px) {
+
+            #Internataional-content {
+                font-size: 26px;
+                line-height: 1.4;
+            }
+
+            .border {
+                width: 100%;
+                height: 90px;
+            }
+
+        }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        .client {
+            height: auto;
+            width: 90%;
+            margin: auto;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 70px;
+            justify-content: space-between;
+            align-items: center;
+            font-family: sans-serif;
+        }
+
+        .first {
+            height: 350px;
+            width: 300px;
+            border: 1px solid #e1dfdf;
+            border-top-left-radius: 49%;
+            border-top-right-radius: 49%;
+            text-align: center;
+            cursor: pointer;
+        }
+
+        .first img {
+            height: 350px;
+            width: 300px;
+            transition: all 2s ease-in-out;
+            transform: translate(-60px, 25px);
+        }
+
+        .first:hover img {
+            transform: translate(-25px, 10px);
+        }
+
+        #second {
+            margin-top: 5rem;
+        }
+
+        .testimonial {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            gap: 30px;
+        }
+
+        .testimonial p {
+            width: 300px;
+            margin: 0;
+        }
+
+        .img {
+            display: flex;
+            flex-direction: column;
+            gap: 30px;
+        }
+
+        .testimonial h2 {
+            font-size: 16px;
+            margin: 0;
+        }
+
+        .testimonial h1 {
+            font-size: 60px;
+            margin: 0;
+            width: 100px;
+        }
+
+        .first-third {
+            width: 70%;
+            margin: auto;
+        }
+
+        /* ---------- TABLET ---------- */
+
+        @media (max-width: 992px) {
+
+            .client {
+                justify-content: center;
+                gap: 40px;
+            }
+
+            .testimonial {
+                text-align: center;
+                align-items: center;
+            }
+
+            .testimonial h1 {
+                font-size: 45px;
+                width: auto;
+            }
+
+            .first-third {
+                width: 100%;
+            }
+
+        }
+
+        /* ---------- MOBILE ---------- */
+
+        @media (max-width: 600px) {
+
+            .client {
+                flex-direction: column;
+                gap: 30px;
+            }
+
+            .first {
+                width: 90%;
+                height: auto;
+            }
+
+            .first img {
+                width: 100%;
+                height: auto;
+                transform: none;
+            }
+
+            .testimonial h1 {
+                font-size: 35px;
+            }
+
+            .testimonial p {
+                width: 100%;
+            }
+
+            #second {
+                margin-top: 0;
+            }
+
+        }
+
+
+
+        /* it is for footer */
+
+
+
+
+
+
+
+
+
+
+
+        /* it is for responsiveness */
+
+
+        /* it is for Mobile phones */
+        @media (max-width: 576px) {
+            #scroll .content h2 {
+                font-size: 59px;
+                font-weight: 500;
+                text-align: center;
+                margin: 0px auto 0px auto;
+                width: 96%;
+                line-height: 101px;
+            }
+        }
+
+
+
+
+
+
+        /*it is for Tablets */
+        @media (max-width: 768px) {
+            #scroll .content h2 {
+                font-size: 59px;
+                font-weight: 500;
+                text-align: center;
+                margin: 0px auto 0px auto;
+                width: 96%;
+                line-height: 101px;
+            }
+        }
+    </style>
+
+</head>
+
+<body>
+
+
+    <!-- it is for header -->
+    <!-- 
+    <header>
+
+        <nav>
+
+            <img src="assets/logo.png" alt="logo" id="logo">
+
+            <ul>
+
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="pages.html">Pages</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="team.html">Team</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="contact.html">Contact</a></li>
+
+            </ul>
+
+        </nav>
+
+    </header> -->
+    <header>
+        <nav>
+            <img src="assets/logo.png" alt="logo" id="logo" />
+
+            <div class="menu-icon">☰</div>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="pages.html">Pages</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="team.html">Team</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+
+    <!-- it is for hero -->
+
+    <section id="hero">
+
+        <div class="content">
+
+            <div class="box" id="b1">
+
+                <h1>#1 Agency for Partnership Growth.</h1>
+
+                <h2>Born in London, we are a squad of partnership experts, growth leads and creatives who help unlock
+                    rapid
+                    growth and empower global industry leaders in hospitality tech.</h2>
+
+                <a href="" id="a1"><button>Contact Us</button></a>
+
+                <a href="" id="a2">See Recent Work</a>
+
+
+            </div>
+
+            <div class="box" id="b2">
+
+                <img src="assets/hero1.webp" alt="img">
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+
+    <!-- it is for main -->
+
+    <main>
+
+
+        <section id="move-s">
+
+            <div id="move">
+
+
+                <div class="content">
+
+                    <img src="https://codeupscale-website.vercel.app/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fhero-section-work4.8dd0dadf.png&w=256&q=75"
+                        alt="">
+
+
+                    <img src="https://codeupscale-website.vercel.app/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fhero-section-work5.0fe3a36a.png&w=256&q=75"
+                        alt="">
+
+                    <img src="https://codeupscale-website.vercel.app/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fhero-section-work6.5d25a43f.png&w=256&q=75"
+                        alt="">
+
+
+                    <img src="https://codeupscale-website.vercel.app/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fhero-section-work7.82f7b4b4.png&w=256&q=75"
+                        alt="">
+
+                    <img src="https://codeupscale-website.vercel.app/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fhero-section-work8.79156b70.png&w=256&q=75"
+                        alt="">
+
+                    <img src="https://codeupscale-website.vercel.app/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fhero-section-work3.79156b70.png&w=256&q=75"
+                        alt="">
+
+                    <img src="https://codeupscale-website.vercel.app/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fhero-section-work4.8dd0dadf.png&w=256&q=75"
+                        alt="">
+
+
+                    <img src="https://codeupscale-website.vercel.app/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fhero-section-work5.0fe3a36a.png&w=256&q=75"
+                        alt="">
+
+                    <img src="https://codeupscale-website.vercel.app/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fhero-section-work6.5d25a43f.png&w=256&q=75"
+                        alt="">
+
+                    <img src="https://codeupscale-website.vercel.app/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fhero-section-work4.8dd0dadf.png&w=256&q=75"
+                        alt="">
+
+
+                    <img src="https://codeupscale-website.vercel.app/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fhero-section-work5.0fe3a36a.png&w=256&q=75"
+                        alt="">
+
+                    <img src="https://codeupscale-website.vercel.app/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fhero-section-work6.5d25a43f.png&w=256&q=75"
+                        alt="">
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <section class="about">
+            <div class="container">
+                <h2 class="about-title">
+                    We want to bring <br />
+                    business and the digital <br />
+                    world together
+                </h2>
+
+                <div class="about-grid">
+                    <div class="about-img big-img"></div>
+
+                    <div class="about-text">
+                        <p>
+                            We believe that we’ve managed to achieve what we set out to do.
+                            Today, we’re proud to bring together people who share our passion
+                            for change. This is how Outcrowd began.
+                        </p>
+
+                        <p>
+                            We were tired of stale design solutions. We felt strongly that
+                            design was more than pretty pictures: it was a powerful tool that
+                            could really transform business.
+                        </p>
+
+                        <img src="https://codeupscale-website.vercel.app/_next/image?url=%2Fimages%2Fa2.jpg&w=384&q=75"
+                            class="shape" />
+                    </div>
+
+                    <div class="about-img small-img">
+                        <img
+                            src="https://codeupscale-website.vercel.app/_next/image?url=%2Fimages%2Fa3.jpg&w=640&q=75" />
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="services">
+            <div class="container">
+                <div class="services-grid">
+                    <div class="service-card">
+                        <h3>Branding <br /><span class="line"></span> Design</h3>
+
+                        <p>
+                            We help brands stand out through aweful, elegant visual design.
+                        </p>
+
+                        <ul>
+                            <li>+ Logo Design</li>
+                            <li>+ Advertisement</li>
+                            <li>+ Promotion</li>
+                        </ul>
+                    </div>
+
+                    <div class="service-card">
+                        <h3>Interactive <br /><span class="line"></span> Design</h3>
+
+                        <p>
+                            We help brands stand out through aweful, elegant visual design.
+                        </p>
+
+                        <ul>
+                            <li>+ Logo Design</li>
+                            <li>+ Advertisement</li>
+                            <li>+ Promotion</li>
+                        </ul>
+                    </div>
+
+                    <div class="service-card">
+                        <h3>Web & Mobile <br /><span class="line"></span> Development</h3>
+
+                        <p>
+                            Modern websites and mobile applications built with performance.
+                        </p>
+
+                        <ul>
+                            <li>+ Web Apps</li>
+                            <li>+ Mobile Apps</li>
+                            <li>+ API Development</li>
+                        </ul>
+                    </div>
+
+                    <div class="service-card">
+                        <h3>Digital <br /><span class="line"></span> Marketing</h3>
+
+                        <p>Data-driven digital marketing strategies to grow your brand.</p>
+
+                        <ul>
+                            <li>+ SEO</li>
+                            <li>+ Advertisement</li>
+                            <li>+ Promotion</li>
+                        </ul>
+                    </div>
+
+                    <div class="service-card">
+                        <h3>Business <br /><span class="line"></span> Strategy</h3>
+
+                        <p>Strategic consulting to help businesses scale effectively.</p>
+
+                        <ul>
+                            <li>+ Research</li>
+                            <li>+ Planning</li>
+                            <li>+ Optimization</li>
+                        </ul>
+                    </div>
+
+                    <div class="service-card">
+                        <h3>Illustration <br /><span class="line"></span> Modeling</h3>
+
+                        <p>Creative illustration and 3D modeling for modern brands.</p>
+
+                        <ul>
+                            <li>+ Character Design</li>
+                            <li>+ Illustration</li>
+                            <li>+ 3D Models</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+
+
+
+        <section id="scroll">
+
+
+
+            <div class="content">
+
+
+                <h2>Why Choose Us</h2>
+
+            </div>
+
+
+
+        </section>
+
+
+
+
+
+        <section class="protfolio-container">
+            <div class="protfolio-card1">
+                <div class="protfolio-card1-text">
+                    <h2>Portfolio Technologies</h2>
+                    <hr>
+                    <div class="card1-bold-text">
+                        <strong>UX / UI</strong>
+                        <p>Usability audits UX research</p>
+                    </div>
+
+                    <div>
+                        <strong>WWW</strong>
+                        <p>Wordpress, Drupal Laravel</p>
+                    </div>
+
+                    <div>
+                        <strong> Mobile apps</strong>
+                        <p>IOS, Andriod Ionic, Flutter</p>
+                    </div>
+
+
+
+                </div>
+
+            </div>
+            <div class="protfolio-card2">
+                <div class="protfolio-card2-text">
+                    <h2 style="font-size: 33px; font-weight: 100;">Our Work</h2>
+                    <h1 style="font-size: 35px;">fueled by User Experience</h1>
+                    <p>Our work is spread across continents and leading industries, as we enjoy solving problems from
+                        all sectors. Today we work with major brands globally and are part of products and solutions
+                        that users love.</p>
+
+                </div>
+                <div class="protfolio-card2-img-card">
+                    <div class="img-card" id="bg1">
+                        <div class="img-logo-bg1"></div>
+
+                    </div>
+                    <div class="img-card" id="bg2">
+                        <div class="img-logo-bg2"></div>
+
+
+                    </div>
+                    <div class="img-card" id="bg3">
+                        <div class="img-logo-bg3"></div>
+                    </div>
+                    <div class="img-card" id="bg4">
+                        <div class="img-logo-bg4"></div>
+                    </div>
+                    <div class="img-card" id="bg5">
+                        <div class="img-logo-bg5"></div>
+                    </div>
+                    <div class="img-card" id="bg6">
+                        <div class="img-logo-bg6"></div>
+                    </div>
+
+
+
+
+
+
+
+
+
+
+
+                </div>
+
+
+
+
+
+
+
+
+
+
+            </div>
+
+
+
+
+
+
+
+
+
+
+
+        </section>
+
+
+
+
+
+        <div class="Internataional-image-hero-section">
+            <div id="Internataional-content-small">Internataional Brands</div>
+            <div>
+                <h3 id="Internataional-content">We are happy to work with global
+                    <br>
+                    largest brands
+                </h3>
+            </div>
+            <div class="dual-brand-list">
+                <div class="image-line1">
+                    <div class="border"><img
+                            src="https://codeupscale-website.vercel.app/_next/image?url=%2Fimages%2Fbrand1.png&w=128&q=75"
+                            alt=""></div>
+                    <div class="border"><img
+                            src="https://codeupscale-website.vercel.app/_next/image?url=%2Fimages%2Fbrand2.png&w=128&q=75"
+                            alt=""></div>
+                    <div class="border"><img
+                            src="https://codeupscale-website.vercel.app/_next/image?url=%2Fimages%2Fbrand3.png&w=128&q=75"
+                            alt=""></div>
+                    <div class="border"><img
+                            src="https://codeupscale-website.vercel.app/_next/image?url=%2Fimages%2Fbrand4.png&w=128&q=75"
+                            alt=""></div>
+                    <div class="border"><img
+                            src="https://codeupscale-website.vercel.app/_next/image?url=%2Fimages%2Fbrand5.png&w=128&q=75"
+                            alt=""></div>
+                    <div class="border"><img
+                            src="https://codeupscale-website.vercel.app/_next/image?url=%2Fimages%2Fbrand6.png&w=128&q=75"
+                            alt=""></div>
+                </div>
+                <div class="image-line2">
+                    <div class="border"><img
+                            src="https://codeupscale-website.vercel.app/_next/image?url=%2Fimages%2Fbrand6.png&w=128&q=75"
+                            alt=""></div>
+                    <div class="border"><img
+                            src="https://codeupscale-website.vercel.app/_next/image?url=%2Fimages%2Fbrand5.png&w=128&q=75"
+                            alt=""></div>
+                    <div class="border"><img
+                            src="https://codeupscale-website.vercel.app/_next/image?url=%2Fimages%2Fbrand4.png&w=128&q=75"
+                            alt=""></div>
+                    <div class="border"><img
+                            src="https://codeupscale-website.vercel.app/_next/image?url=%2Fimages%2Fbrand3.png&w=128&q=75"
+                            alt=""></div>
+                    <div class="border"><img
+                            src="https://codeupscale-website.vercel.app/_next/image?url=%2Fimages%2Fbrand2.png&w=128&q=75"
+                            alt=""></div>
+                    <div class="border"><img
+                            src="https://codeupscale-website.vercel.app/_next/image?url=%2Fimages%2Fbrand1.png&w=128&q=75"
+                            alt=""></div>
+                </div>
+            </div>
+        </div>
+
+
+
+
+
+        <div class="client">
+            <div class="first">
+                <div class="img">
+                    <img src="https://codeupscale-website.vercel.app/_next/image?url=%2Fimages%2Ftestimonial1.png&w=640&q=75"
+                        alt="" />
+                    <div class="img-con">
+                        <p>Jessica Sherlock</p>
+                        <p>Manager, Oitaka</p>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial">
+                <h2>Testimonials</h2>
+                <h1>Clients Feedback</h1>
+                <p>
+                    Our happy customers give us impactfull and positive feedback on our
+                    services, customer supports & etc.
+                </p>
+            </div>
+            <div class="first" id="second">
+                <div class="img">
+                    <img src="https://codeupscale-website.vercel.app/_next/image?url=%2Fimages%2Ftestimonial2.png&w=640&q=75"
+                        alt="" />
+                    <div class="img-con">
+                        <p>Jessica Sherlock</p>
+                        <p>Manager, Oitaka</p>
+                    </div>
+                </div>
+            </div>
+            <div class="first-third">
+                <div class="first" id="third">
+                    <div class="img">
+                        <img src="https://codeupscale-website.vercel.app/_next/image?url=%2Fimages%2Ftestimonial3.png&w=640&q=75"
+                            alt="" />
+                        <div class="img-con">
+                            <p>Jessica Sherlock</p>
+                            <p>Manager, Oitaka</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    </main>
+
+
+
+
+
+
+
+    <div id="mian-footer">
+        <div class="img"></div>
+        <div class="footer-content">
+            <div class="main-content">
+
+                <div class="footer-content1">
+                    <div class="colum1">
+                        <div class="colum1-content">
+                            <img src="https://codeupscale-website.vercel.app/_next/image?url=%2Fimages%2Flogo.png&w=384&q=75"
+                                alt="logo">
+                            <div class="colum1-text">
+                                <p>When do they work well, and when do they on us and finally, when do we actually need
+                                    how can we avoid them.
+                                <p>
+                            </div>
+                            <div class="icon">
+                                <i class="fa fa-facebook"></i>
+                                <i class="fa fa-twitter"></i>
+                                <i class="fa fa-instagram"></i>
+                                <i class="fa fa-linkedin"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="colum2">
+                        <li class="lead">Information</li>
+                        <li>About Company</li>
+                        <li>Case Study</li>
+                        <li>Career</li>
+                        <li>Blog</li>
+                        <li>Contact</li>
+                    </div>
+                    <div class="colum3">
+                        <li class="lead2">Contact Us</li>
+                        <li>Valentin, Street Road 24, New York, USA - 67452</li>
+                        <li>(+02) 574 - 328 - 301</li>
+                        <li>info@buildyexample.com</li>
+                    </div>
+
+                </div>
+                <div class="footer-content2">
+                    <div class="reserved">
+                        <p>© 2022 - 2025 | Alrights reserved <span>codeupscale.com</span></p>
+
+                    </div>
+                    <div class="email">
+                        <input type="email" placeholder="Enter your email">
+                        <i class="fa fa-envelope"></i>
+
+                    </div>
+                </div>
+            </div>
+            <div class="time-content">
+                <div class="have">
+                    <h1>Have a project in your mind?</h1>
+                    <h2>09 : 00 AM - 10 : 30 PM</h2>
+                    <h3>Saturday - Thursday</h3>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+
+
+
+
+</body>
+
+</html>
